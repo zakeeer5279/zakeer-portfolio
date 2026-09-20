@@ -15,7 +15,7 @@ import { SocialIcons } from "@/components/ui/social-icons";
 import { GlassCard } from "@/components/ui/glass-card";
 import { RotatingText } from "@/components/ui/rotating-text";
 import { Counter } from "@/components/ui/counter";
-import profileAsset from "@/assets/about-profile.png.asset.json";
+import profileImage from "@/assets/profile.jpg";
 
 const icons: Record<string, LucideIcon> = {
   ClipboardCheck,
@@ -71,7 +71,7 @@ function HeroVisual() {
         className="absolute inset-[18%] overflow-hidden rounded-full border border-border/60 bg-card shadow-[0_30px_90px_-30px_color-mix(in_oklab,var(--primary)_55%,transparent)]"
       >
         <img
-          src={profileAsset.url}
+          src={profileImage}
           alt={`${profile.name}, ${profile.role}`}
           width={1024}
           height={1024}

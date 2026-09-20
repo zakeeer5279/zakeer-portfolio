@@ -16,12 +16,11 @@ import { SectionTitle } from "@/components/ui/section-title";
 import { GlassCard } from "@/components/ui/glass-card";
 import { Reveal } from "@/components/ui/reveal";
 import { PrimaryButton, SecondaryButton } from "@/components/ui/buttons";
-import aboutProfileAsset from "@/assets/about-profile.png.asset.json";
-
+import profileImage from "@/assets/profile.jpg";
 const quickInfo = [
   { Icon: MapPin, label: "Location", value: "India" },
   { Icon: Briefcase, label: "Current Role", value: "Associate Project Manager" },
-  { Icon: Building2, label: "Domain", value: "Infrastructure & Facilities Operations" },
+  { Icon: Building2, label: "Domain", value: "Infrastructure &  Operations" },
   { Icon: Target, label: "Interests", value: "Project Management, Technology, AI, Data Analytics" },
 ];
 
@@ -34,7 +33,7 @@ const features = [
   {
     Icon: Building2,
     title: "Infrastructure Operations",
-    description: "Managing facilities, campus infrastructure, maintenance, and operational excellence.",
+    description: "Managing infrastructure operations, campus infrastructure, maintenance, and operational excellence.",
   },
   {
     Icon: Cpu,
@@ -85,7 +84,7 @@ export function About() {
                 <GlassCard className="relative overflow-hidden rounded-[1.75rem] p-2 shadow-[0_30px_80px_-30px_color-mix(in_oklab,var(--primary)_40%,transparent)] transition-all duration-500 hover:shadow-[0_40px_100px_-30px_color-mix(in_oklab,var(--primary)_55%,transparent)]">
                   <div className="overflow-hidden rounded-[1.35rem]">
                     <img
-                      src={aboutProfileAsset.url}
+                      src={profileImage}
                       alt="Zakeer — Associate Project Manager"
                       width={1254}
                       height={1254}
@@ -119,7 +118,7 @@ export function About() {
                 <span className="text-gradient">Measurable Results.</span>
               </h3>
               <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-                I am an Associate Project Manager passionate about delivering infrastructure and operational projects with precision. My work combines project planning, stakeholder coordination, vendor management, facilities operations, and technology to create efficient, scalable solutions. I enjoy improving processes, solving operational challenges, and delivering measurable outcomes.
+                I am an Associate Project Manager passionate about delivering infrastructure and operational projects with precision. My work combines project planning, stakeholder coordination, vendor management,  operations, and technology to create efficient, scalable solutions. I enjoy improving processes, solving operational challenges, and delivering measurable outcomes.
               </p>
             </Reveal>
 

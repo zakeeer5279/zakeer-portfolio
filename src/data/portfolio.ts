@@ -1,8 +1,8 @@
 export const profile = {
   name: "Zakeer",
   role: "Associate Project Manager",
-  location: "Bengaluru, India",
-  email: "zakeer.pm@gmail.com",
+  location: "Hyderabad, India",
+  email: "shaikzakeer5279@gmail.com",
   tagline:
     "Building Smart Infrastructure, Delivering Complex Projects, and Driving Operational Excellence.",
   summary:
@@ -18,7 +18,7 @@ export const profile = {
 export const roles = [
   "Project Management",
   "Infrastructure Operations",
-  "Facilities Management",
+  "Vendor Coordination",
   "Process Optimization",
   "Technology & Data Analytics",
 ];
