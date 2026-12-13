@@ -77,9 +77,7 @@ export function Projects() {
               </button>
             ))}
             <span className="ml-auto text-sm tabular-nums text-muted-foreground">
-              <span className="text-foreground">
-                {String(visible.length).padStart(2, "0")}
-              </span>{" "}
+              <span className="text-foreground">{String(visible.length).padStart(2, "0")}</span>{" "}
               Projects
             </span>
           </div>
@@ -123,7 +121,7 @@ export function Projects() {
                   onClick={() => setActive(project)}
                   className="mt-6 inline-flex items-center gap-2 self-start text-sm font-medium text-primary transition-all duration-300 hover:gap-3"
                 >
-                  View Case Study
+                  View Case Study · Content under review
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </button>
               </GlassCard>
@@ -204,7 +202,7 @@ function CaseStudyDialog({ project, onClose }: { project: Project | null; onClos
           <div className="p-6 sm:p-8">
             <DialogHeader className="text-left">
               <span className="inline-flex w-fit rounded-full border border-glass-border px-3 py-1 text-[11px] font-medium uppercase tracking-[0.18em] text-accent">
-                Case Study
+                Case Study · Content under review
               </span>
               <DialogTitle className="mt-3 text-2xl font-semibold tracking-tight">
                 {project.name}
@@ -237,7 +235,7 @@ function CaseStudyDialog({ project, onClose }: { project: Project | null; onClos
                 >
                   <p className="text-xs tabular-nums text-primary">{section.number}</p>
                   <h4 className="mt-1 text-sm font-semibold tracking-tight">{section.title}</h4>
-                  {section.points.length > 0 ? (
+                  {section.number === "01" && section.points.length > 0 ? (
                     <ul className="mt-3 space-y-2">
                       {section.points.map((point) => (
                         <li

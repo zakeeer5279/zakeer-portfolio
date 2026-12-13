@@ -12,8 +12,8 @@ export function Contact() {
       <div className="mx-auto max-w-6xl">
         <SectionTitle
           eyebrow="Contact"
-          title="Let's talk about your next release"
-          description="Available for associate project manager and delivery roles, plus short-term program consulting."
+          title="Let’s start a conversation"
+          description="Get in touch to discuss work, ideas, or a project."
           align="center"
         />
         <Reveal delay={0.08}>
@@ -23,7 +23,7 @@ export function Contact() {
             </span>
             <p className="mt-6 text-xl font-medium tracking-tight sm:text-2xl">{profile.email}</p>
             <p className="mt-2 text-sm text-muted-foreground">
-              Usually replies within one business day.
+              Contact address from the existing portfolio; pending owner review.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <PrimaryButton href={`mailto:${profile.email}`}>Send an email</PrimaryButton>

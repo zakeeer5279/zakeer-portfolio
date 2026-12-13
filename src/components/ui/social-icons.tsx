@@ -1,30 +1,28 @@
-import { Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Mail, ArrowUpRight } from "lucide-react";
 import { profile } from "@/data/portfolio";
+import { reviewedSocialLinks } from "@/data/template";
 import { cn } from "@/lib/utils";
-
-const items = [
-  { label: "LinkedIn", href: profile.socials.linkedin, Icon: Linkedin },
-  { label: "GitHub", href: profile.socials.github, Icon: Github },
-  { label: "X", href: profile.socials.x, Icon: Twitter },
-  { label: "Email", href: `mailto:${profile.email}`, Icon: Mail },
-];
-
 export function SocialIcons({ className }: { className?: string }) {
   return (
-    <ul className={cn("flex items-center gap-2", className)}>
-      {items.map(({ label, href, Icon }) => (
-        <li key={label}>
-          <a
-            href={href}
-            aria-label={label}
-            target={href.startsWith("http") ? "_blank" : undefined}
-            rel="noreferrer"
-            className="glass-panel grid h-10 w-10 place-items-center rounded-full text-muted-foreground transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/50 hover:text-primary"
-          >
-            <Icon className="h-4 w-4" aria-hidden="true" />
+    <ul className={cn("flex flex-wrap items-center gap-3", className)}>
+      <li>
+        <a
+          className="flex min-h-11 items-center gap-2 text-xs hover:text-accent"
+          href={`mailto:${profile.email}`}
+          aria-label="Email Zakeer"
+        >
+          <Mail className="size-4" />
+          Email <ArrowUpRight className="size-3" />
+        </a>
+      </li>
+      {reviewedSocialLinks.map((link) => (
+        <li key={link.url}>
+          <a className="text-xs" href={link.url} target="_blank" rel="noreferrer">
+            {link.label}
           </a>
         </li>
       ))}
+      <li className="label text-muted-foreground">Social links under review</li>
     </ul>
   );
 }

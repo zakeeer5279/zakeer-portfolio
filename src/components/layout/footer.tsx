@@ -1,4 +1,5 @@
-import { navLinks, profile } from "@/data/portfolio";
+import { templateNav as navLinks } from "@/data/template";
+import { profile } from "@/data/portfolio";
 import { SocialIcons } from "@/components/ui/social-icons";
 
 export function Footer() {
@@ -8,7 +9,7 @@ export function Footer() {
         <div className="min-w-0">
           <p className="text-sm font-semibold text-foreground">{profile.name}</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            {profile.role} · {profile.location}
+            Personal portfolio · Content under review
           </p>
           <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
             {navLinks.map((link) => (

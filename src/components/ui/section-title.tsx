@@ -1,6 +1,5 @@
-import { cn } from "@/lib/utils";
 import { Reveal } from "@/components/ui/reveal";
-
+import { cn } from "@/lib/utils";
 export function SectionTitle({
   eyebrow,
   title,
@@ -16,16 +15,17 @@ export function SectionTitle({
 }) {
   return (
     <Reveal>
-      <div className={cn("max-w-2xl", align === "center" && "mx-auto text-center", className)}>
-        <span className="glass-panel inline-flex rounded-full px-3 py-1 text-xs font-medium uppercase tracking-[0.18em] text-accent">
+      <div className={cn(align === "center" && "text-center", className)}>
+        <p className="label mb-6 flex items-center gap-3 text-muted-foreground">
+          <span className="h-1.5 w-1.5 bg-primary" />
           {eyebrow}
-        </span>
-        <h2 className="mt-4 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-          {title}
-        </h2>
-        {description ? (
-          <p className="mt-3 text-base leading-relaxed text-muted-foreground">{description}</p>
-        ) : null}
+        </p>
+        <h2 className="display-title max-w-3xl">{title}</h2>
+        {description && (
+          <p className="mt-5 max-w-xl text-sm leading-relaxed text-muted-foreground">
+            {description}
+          </p>
+        )}
       </div>
     </Reveal>
   );

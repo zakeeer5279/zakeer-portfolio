@@ -8,3 +8,8 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+## Portfolio presentation
+- Keep the existing TanStack Start stack and componentized section architecture; the visual pass needs no additional runtime dependencies.
+- Keep review-only presentation state in src/data/template.ts and preserve the original portfolio/project data; content review must not silently rewrite owner source data.
+- Use Radix dialogs and accordions for keyboard/focus behavior and MotionConfig with reducedMotion="user"; accessible interactions must survive visual changes.
